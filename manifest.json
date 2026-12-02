@@ -4580,6 +4580,25 @@
         "Bm7"
       ],
       "file": "days/2026-11-30.html"
+    },
+    {
+      "date": "2026-12-02",
+      "day_number": 245,
+      "week_number": 35,
+      "key": "G",
+      "progression": "ii\u00b0 \u2013 V \u2013 i (minor)",
+      "stage": "Full Review",
+      "levels": [
+        "basic",
+        "intermediate",
+        "advanced"
+      ],
+      "chords": [
+        "A\u00f87",
+        "D7(b9)",
+        "Gm7"
+      ],
+      "file": "days/2026-12-02.html"
     }
   ]
 }
