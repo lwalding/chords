@@ -4639,6 +4639,26 @@
         "B7"
       ],
       "file": "days/2026-12-04.html"
+    },
+    {
+      "date": "2026-12-05",
+      "day_number": 248,
+      "week_number": 36,
+      "key": "Gb",
+      "progression": "Rhythm Changes (A section)",
+      "stage": "Full Review",
+      "levels": [
+        "basic",
+        "intermediate",
+        "advanced"
+      ],
+      "chords": [
+        "Gbmaj7",
+        "Ebm7",
+        "Abm7",
+        "Db7"
+      ],
+      "file": "days/2026-12-05.html"
     }
   ]
 }
