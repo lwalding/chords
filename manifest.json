@@ -4719,6 +4719,25 @@
         "Ab7"
       ],
       "file": "days/2026-12-08.html"
+    },
+    {
+      "date": "2026-12-09",
+      "day_number": 252,
+      "week_number": 36,
+      "key": "G",
+      "progression": "Blues (I \u2013 IV \u2013 V)",
+      "stage": "Full Review",
+      "levels": [
+        "basic",
+        "intermediate",
+        "advanced"
+      ],
+      "chords": [
+        "G7",
+        "C7",
+        "D7"
+      ],
+      "file": "days/2026-12-09.html"
     }
   ]
 }
