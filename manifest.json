@@ -4738,6 +4738,26 @@
         "D7"
       ],
       "file": "days/2026-12-09.html"
+    },
+    {
+      "date": "2026-12-10",
+      "day_number": 253,
+      "week_number": 37,
+      "key": "F",
+      "progression": "Rhythm Changes (A section)",
+      "stage": "Full Review",
+      "levels": [
+        "basic",
+        "intermediate",
+        "advanced"
+      ],
+      "chords": [
+        "Fmaj7",
+        "Dm7",
+        "Gm7",
+        "C7"
+      ],
+      "file": "days/2026-12-10.html"
     }
   ]
 }
