@@ -4816,6 +4816,26 @@
         "Bm7"
       ],
       "file": "days/2026-12-13.html"
+    },
+    {
+      "date": "2026-12-15",
+      "day_number": 258,
+      "week_number": 37,
+      "key": "G",
+      "progression": "I \u2013 vi \u2013 ii \u2013 V",
+      "stage": "Full Review",
+      "levels": [
+        "basic",
+        "intermediate",
+        "advanced"
+      ],
+      "chords": [
+        "Gmaj7",
+        "Em7",
+        "Am7",
+        "D7"
+      ],
+      "file": "days/2026-12-15.html"
     }
   ]
 }
