@@ -4876,6 +4876,25 @@
         "D7"
       ],
       "file": "days/2026-12-17.html"
+    },
+    {
+      "date": "2026-12-18",
+      "day_number": 261,
+      "week_number": 38,
+      "key": "G",
+      "progression": "ii \u2013 V \u2013 I",
+      "stage": "Full Review",
+      "levels": [
+        "basic",
+        "intermediate",
+        "advanced"
+      ],
+      "chords": [
+        "Am7",
+        "D7",
+        "Gmaj7"
+      ],
+      "file": "days/2026-12-18.html"
     }
   ]
 }
