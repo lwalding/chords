@@ -4974,6 +4974,25 @@
         "Bbmaj7"
       ],
       "file": "days/2026-12-22.html"
+    },
+    {
+      "date": "2026-12-23",
+      "day_number": 266,
+      "week_number": 38,
+      "key": "C",
+      "progression": "ii \u2013 V \u2013 I",
+      "stage": "Full Review",
+      "levels": [
+        "basic",
+        "intermediate",
+        "advanced"
+      ],
+      "chords": [
+        "Dm7",
+        "G7",
+        "Cmaj7"
+      ],
+      "file": "days/2026-12-23.html"
     }
   ]
 }
