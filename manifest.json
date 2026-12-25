@@ -5013,6 +5013,26 @@
         "Bb7"
       ],
       "file": "days/2026-12-24.html"
+    },
+    {
+      "date": "2026-12-25",
+      "day_number": 268,
+      "week_number": 39,
+      "key": "C",
+      "progression": "I \u2013 vi \u2013 ii \u2013 V",
+      "stage": "Full Review",
+      "levels": [
+        "basic",
+        "intermediate",
+        "advanced"
+      ],
+      "chords": [
+        "Cmaj7",
+        "Am7",
+        "Dm7",
+        "G7"
+      ],
+      "file": "days/2026-12-25.html"
     }
   ]
 }
