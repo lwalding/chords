@@ -5073,6 +5073,26 @@
         "Ab7"
       ],
       "file": "days/2026-12-27.html"
+    },
+    {
+      "date": "2026-12-28",
+      "day_number": 271,
+      "week_number": 39,
+      "key": "E",
+      "progression": "Rhythm Changes (A section)",
+      "stage": "Full Review",
+      "levels": [
+        "basic",
+        "intermediate",
+        "advanced"
+      ],
+      "chords": [
+        "Emaj7",
+        "Dbm7",
+        "Gbm7",
+        "B7"
+      ],
+      "file": "days/2026-12-28.html"
     }
   ]
 }
