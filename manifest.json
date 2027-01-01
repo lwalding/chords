@@ -5150,6 +5150,26 @@
         "E7"
       ],
       "file": "days/2026-12-31.html"
+    },
+    {
+      "date": "2027-01-01",
+      "day_number": 275,
+      "week_number": 40,
+      "key": "B",
+      "progression": "I \u2013 vi \u2013 ii \u2013 V",
+      "stage": "Full Review",
+      "levels": [
+        "basic",
+        "intermediate",
+        "advanced"
+      ],
+      "chords": [
+        "Bmaj7",
+        "Abm7",
+        "Dbm7",
+        "Gb7"
+      ],
+      "file": "days/2027-01-01.html"
     }
   ]
 }
