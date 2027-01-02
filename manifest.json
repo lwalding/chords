@@ -5170,6 +5170,25 @@
         "Gb7"
       ],
       "file": "days/2027-01-01.html"
+    },
+    {
+      "date": "2027-01-02",
+      "day_number": 276,
+      "week_number": 40,
+      "key": "Bb",
+      "progression": "ii \u2013 V \u2013 I",
+      "stage": "Full Review",
+      "levels": [
+        "basic",
+        "intermediate",
+        "advanced"
+      ],
+      "chords": [
+        "Cm7",
+        "F7",
+        "Bbmaj7"
+      ],
+      "file": "days/2027-01-02.html"
     }
   ]
 }
